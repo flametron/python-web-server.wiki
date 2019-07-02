@@ -5,5 +5,5 @@
 * index: A **string** denoting the name of the index file (default: "index.html")
 * connections: An *integer* denoting the maximum simultaneous connections (default: 5)
 * logs: A **string** denoting the log file (default: "\logs\log.txt" in same directory as script)
-* customExtensions: A **string** containing custom file extensions to display in browser, False otherwise (default: False) 
+* customExtensions: A **string** containing custom file extensions to display in browser, False otherwise (default: False) ( [list of extensions already defined](https://github.com/flametron/python-web-server/wiki/Predefined-file-extensions) )
 * error404: A **string** containing the 404 Error page (default: "\htdocs\error404.html" in same directory as script)
