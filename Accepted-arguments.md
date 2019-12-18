@@ -7,3 +7,8 @@
 * _**logs**_: A **string** denoting the log file (default: _"\logs\logs.txt"_ in same directory as script)
 * _**customExtensions**_: A **string** containing custom file extensions to display in browser, False otherwise (default: _False_) ( [list of extensions already defined](https://github.com/flametron/python-web-server/wiki/Predefined-file-extensions) )
 * _**error404**_: A **string** containing the 404 Error page (default: _"\htdocs\error404.html"_ in same directory as script)
+
+
+### Notes:
+By default, the server will be accessible by the localhost only. In order to open it to outside traffic, use your system IP.
+Using 0.0.0.0 hostname will also grant access by both localhost and system IP. 
